@@ -1,4 +1,4 @@
-# Blender StopMotion.
+## Blender StopMotion.
 The Blender StopMotion Addon is designed at the moment to work with a suite of tools that are in a state of development.
 1. AnimAll + Autokey Addon: https://github.com/SuddenDevelopment/animall-autokey
 2. Anim Controls Addon: ..........
