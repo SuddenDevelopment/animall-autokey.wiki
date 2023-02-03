@@ -27,7 +27,7 @@ Blender is a big program and there aren't too many people who understand all of 
 
 
 
-## Contributor credit:
+## Contributor credits:
 * _Your Name Could be here_
 * Anthony Aragues
 * Adam Earle
