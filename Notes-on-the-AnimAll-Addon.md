@@ -7,14 +7,14 @@ the user is now creating keys 3 levels deep. They are
 2. Dat Block level.
 3. Vertex level.
 
+___
+### Committing keys 
+Keys are only committed if the vertices have been changed/ manipulated/ touched in some way.
 
 ___
 ### Keyframe Color 
-changing the color AnimeAll keys is really going to help with keyframe management.
+Changing the color of the AnimeAll keys is going to help with keyframe management on the timeline.
 
 ___
 ### Scrubbing the timeline.
-
-___
-### Committing keys 
-Keys are only committed if the vertices have been changed
+keyframes will only start to appear from the first AnimAll key frame is set.
