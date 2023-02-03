@@ -17,4 +17,11 @@ Changing the color of the AnimeAll keys is going to help with keyframe managemen
 
 ___
 ### Scrubbing the timeline.
-keyframes will only start to appear from the first AnimAll key frame is set.
+keyframes will only start to appear from the first AnimAll keyframe that's set on the timeline.
+
+**Workaround:** 
+In _**Preferences **_ allow _**negative keyframing**_.
+1. Set 2 _(two)_ Stopmotion duplicate.
+2. Set 2 _(two)_ AnimAll keyframes at the same time as the StopMotion duplicate keys.
+
+This will help AnimAll addon behave
