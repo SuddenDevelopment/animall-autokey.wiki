@@ -18,16 +18,18 @@ StopMotion & AnimAll will eventually be rolled into one package with better keyf
 > 4. Point Radius.
 > 5. Point Tilt.
 > 6. Spline Material Index.
-___
-### Committing keys 
+
+
+# Working AnimAll Now
+### Committing keyframes:
 **BUG:** Keys are only committed if the vertices have been changed/ manipulated/ touched in some way.
 
 ___
-### Keyframe Color 
+### Keyframe Color:
 Changing the color of the AnimeAll keys is going to help with keyframe management on the timeline.
 
 ___
-### Scrubbing the timeline.
+### Scrubbing the timeline:
 keyframes will only start to appear from the first AnimAll keyframe that's set on the timeline.
 
 **Workaround:** 
