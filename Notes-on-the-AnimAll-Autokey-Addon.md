@@ -1,11 +1,14 @@
 # Working with the Stopmotion Addon
-Working with the StopMotion addon adds an extra level of complexity.
-the user is now creating keys 3 levels deep. They are
+Working with the StopMotion addon adds an extra level of complexity and flexible creativity.
+The user is now creating keys 3 levels deep. AnimAll _(Vertex data)_ keyframes.
 
 **Keyframe levels:**
 1. Object level.
 2. Dat Block level.
 3. Vertex level.
+
+Because StopMotion keyframes are like adding new pages book, like new pages holding content, StopMotion keyframes will only contain relevant AnimAll keyframes for each new stop motion keyframe.
+
 
 ___
 ### Committing keys 
