@@ -7,8 +7,17 @@ The user is now creating keys 3 levels deep. AnimAll _(Vertex data)_ keyframes.
 2. Dat Block level.
 3. Vertex level.
 
-Because StopMotion keyframes are like adding new pages book, like new pages holding content, StopMotion keyframes will only contain relevant AnimAll keyframes for each new stop motion keyframe.
+Because StopMotion keyframes are like adding new pages to a book, like new pages holding new content, StopMotion keyframes will only contain relevant AnimAll _(Vertex data)_ keyframes for each new stop motion keyframe.
 
+StopMotion & AnimAll will eventually be rolled into one package with better keyframe management. So what does this look like?
+
+Insert keyframe menu will option to insert
+1. StopMotion
+2. StopMotion Point Location Radius Tilt
+3. Point Location
+4. Point Radius
+5. Point Tilt
+6. Spline Material Index
 
 ___
 ### Committing keys 
