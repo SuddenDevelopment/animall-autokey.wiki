@@ -4,7 +4,7 @@ The user is now creating keys 3 levels deep. AnimAll _(Vertex data)_ keyframes.
 
 **Keyframe levels:**
 1. Object level.
-2. Dat Block level.
+2. Data Block level.
 3. Vertex level.
 
 Because StopMotion keyframes are like adding new pages to a book, like new pages holding new content, StopMotion keyframes will only contain relevant AnimAll _(Vertex data)_ keyframes for each new stop motion keyframe.
