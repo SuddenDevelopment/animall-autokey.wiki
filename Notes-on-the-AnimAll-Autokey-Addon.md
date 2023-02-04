@@ -20,7 +20,7 @@ StopMotion & AnimAll will eventually be rolled into one package with better keyf
 > 6. Spline Material Index.
 
 
-# Working AnimAll Now
+# Working With AnimAll Now
 ### Committing keyframes:
 **BUG:** Keys are only committed if the vertices have been changed/ manipulated/ touched in some way.
 
