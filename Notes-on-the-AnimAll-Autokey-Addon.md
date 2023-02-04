@@ -11,17 +11,16 @@ Because StopMotion keyframes are like adding new pages to a book, like new pages
 
 StopMotion & AnimAll will eventually be rolled into one package with better keyframe management. So what does this look like?
 
-Insert keyframe menu will option to insert
-1. StopMotion
-2. StopMotion Point Location Radius Tilt
-3. Point Location
-4. Point Radius
-5. Point Tilt
-6. Spline Material Index
+1. Keyframes will have a defined color.
+2. Insert keyframe menu will option to insert.
+2.1. StopMotion.
+
+
+
 
 ___
 ### Committing keys 
-Keys are only committed if the vertices have been changed/ manipulated/ touched in some way.
+**BUG:** Keys are only committed if the vertices have been changed/ manipulated/ touched in some way.
 
 ___
 ### Keyframe Color 
