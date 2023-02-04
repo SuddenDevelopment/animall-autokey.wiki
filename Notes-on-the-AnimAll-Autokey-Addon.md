@@ -11,14 +11,6 @@ Because StopMotion keyframes are like adding new pages to a book, like new pages
 
 StopMotion & AnimAll will eventually be rolled into one package with better keyframe management. So what does this look like?
 
-1. Keyframes will have a defined color.
-2. Insert keyframe menu will option to insert.
-2.1. StopMotion.
-   2.2. StopMotion Point Location Radius Tilt.
-   2.3. Point Location.
-   2.4. Point Radius.
-   2.5. Point Tilt.
-   2.6. Spline Material Index.
 
 
 
