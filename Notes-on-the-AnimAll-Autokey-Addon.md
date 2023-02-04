@@ -10,10 +10,6 @@ The user is now creating keys 3 levels deep. AnimAll _(Vertex data)_ keyframes.
 Because StopMotion keyframes are like adding new pages to a book, like new pages holding new content, StopMotion keyframes will only contain relevant AnimAll _(Vertex data)_ keyframes for each new stop motion keyframe.
 
 StopMotion & AnimAll will eventually be rolled into one package with better keyframe management. So what does this look like?
-
-
-
-
 ___
 ### Committing keys 
 **BUG:** Keys are only committed if the vertices have been changed/ manipulated/ touched in some way.
