@@ -10,14 +10,14 @@ The user is now creating keys 3 levels deep. AnimAll _(Vertex data)_ keyframes.
 Because StopMotion keyframes are like adding new pages to a book, like new pages holding new content, StopMotion keyframes will only contain relevant AnimAll _(Vertex data)_ keyframes for each new stop motion keyframe.
 
 StopMotion & AnimAll will eventually be rolled into one package with better keyframe management. So what does this look like?
-Keyframes will have a defined color.
-Insert keyframe menu will option to insert.
-StopMotion.
-StopMotion Point Location Radius Tilt.
-Point Location.
-Point Radius.
-Point Tilt.
-Spline Material Index.
+1. Keyframes will have a defined color.
+1. Insert keyframe menu will option to insert.
+1. StopMotion.
+1. StopMotion Point Location Radius Tilt.
+1. Point Location.
+1. Point Radius.
+1. Point Tilt.
+1. Spline Material Index.
 ___
 ### Committing keys 
 **BUG:** Keys are only committed if the vertices have been changed/ manipulated/ touched in some way.
