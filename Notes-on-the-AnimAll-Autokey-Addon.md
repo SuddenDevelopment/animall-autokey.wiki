@@ -1,3 +1,11 @@
+# Important to know
+AnimAll only works with vertex data. That means it only works with:
+
+1. Mesh.
+1. Curves.
+1. Surface.
+
+
 # Working with the Stopmotion Addon
 Working with the StopMotion addon adds an extra level of complexity and flexible creativity.
 The user is now creating keys 3 levels deep. AnimAll _(Vertex data)_ keyframes.
