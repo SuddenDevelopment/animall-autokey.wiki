@@ -2,8 +2,14 @@
 AnimAll only works with vertex data. That means it only works with:
 
 1. Mesh.
-1. Curves.
-1. Surface.
+
+![image](https://user-images.githubusercontent.com/16330340/218752281-ba3a4de6-9e40-4dff-92f4-be58fbb3135b.png)
+
+2. Curves.
+3. Surface.
+
+![image](https://user-images.githubusercontent.com/16330340/218752394-5c9d77ac-076d-4891-95a1-32a2aab51743.png)
+
 
 
 # Working with the Stopmotion Addon
