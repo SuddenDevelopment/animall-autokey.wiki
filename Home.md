@@ -21,14 +21,14 @@ Blender is a big program and there aren't too many people who understand all of 
 >
 > 4. Google Translate: _When you're trying to read up on how other countries are doing things, translation can help a lot. It's not perfect, but it can help._ [https://translate.google.com/?source=gtx](https://translate.google.com/?source=gtx)
 >
-> 5. Urban Dictionary: _Every subculture and country has its own way of communicating and this can change from city to city country to country. This dictionary can be great for understanding different slangs being used in conversation._ [https://www.urbandictionary.com/](https://www.urbandictionary.com/)
+> 5. Urban Dictionary: _Every subculture and country has its own way of communicating and this can change from city to city country to country. This dictionary can be great for understanding different slang being used in conversation._ [https://www.urbandictionary.com/](https://www.urbandictionary.com/)
 >
 > 6. Handbrake: _Compresses movie files into small manageable file sizes for faster upload with minimal loss in resolution._ [https://handbrake.fr/](https://handbrake.fr/)
 
 
 
 ## Contributor credits:
-* _Your Name Could be here_
-* Anthony Aragues
-* Adam Earle
+* _Your Name Could be here_ Beta Tester, User, Evangelist
+* Anthony Aragues - Developer
+* Adam Earle - Developer
 
